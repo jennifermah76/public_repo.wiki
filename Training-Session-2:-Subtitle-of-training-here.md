@@ -1,9 +1,9 @@
 ## CHAPTER I
 
-### JONATHAN HARKER’S JOURNAL
+JONATHAN HARKER’S JOURNAL
 (Kept in shorthand.)
 
-#### 3 May. 
+3 May. 
 
 Bistritz.—Left Munich at 8:35 P. M., on 1st May, arriving at Vienna early next morning; should have arrived at 6:46, but train was an hour late. Buda-Pesth seems a wonderful place, from the glimpse which I got of it from the train and the little I could walk through the streets. I feared to go very far from the station, as we had arrived late and would start as near the correct time as possible. The impression I had was that we were leaving the West and entering the East; the most western of splendid bridges over the Danube, which is here of noble width and depth, took us among the traditions of Turkish rule.
 
@@ -87,9 +87,9 @@ When I could see again the driver was climbing into the calèche, and the wolves
 
 ## CHAPTER II
 
-### JONATHAN HARKER’S JOURNAL—continued
+JONATHAN HARKER’S JOURNAL—continued
 
-#### 5 May.
+5 May.
 
 —I must have been asleep, for certainly if I had been fully awake I must have noticed the approach of such a remarkable place. In the gloom the courtyard looked of considerable size, and as several dark ways led from it under great round arches, it perhaps seemed bigger than it really is. I have not yet been able to see it by daylight.
 
