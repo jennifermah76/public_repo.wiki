@@ -1,7 +1,11 @@
 ## Letter 1
 To Mrs. Saville, England.
 
-### St. Petersburgh, Dec. 11th, 17—.
+### St. Petersburgh, Dec. 11th
+
+#### Subheader 4
+
+##### Subheader 5
 
 You will rejoice to hear that no disaster has accompanied the commencement of an enterprise which you have regarded with such evil forebodings. I arrived here yesterday, and my first task is to assure my dear sister of my welfare and increasing confidence in the success of my undertaking.
 
@@ -28,7 +32,7 @@ R. Walton
 
 To Mrs. Saville, England.
 
-### Archangel, 28th March, 17—.
+### Archangel, 28th March
 
 How slowly the time passes here, encompassed as I am by frost and snow! Yet a second step is taken towards my enterprise. I have hired a vessel and am occupied in collecting my sailors; those whom I have already engaged appear to be men on whom I can depend and are certainly possessed of dauntless courage.
 
@@ -51,7 +55,7 @@ Robert Walton
 
 To Mrs. Saville, England.
 
-### July 7th, 17—.
+### July 7th
 
 My dear Sister,
 
@@ -71,7 +75,7 @@ R.W.
 
 To Mrs. Saville, England.
 
-### August 5th, 17—.
+### August 5th
 
 So strange an accident has happened to us that I cannot forbear recording it, although it is very probable that you will see me before these papers can come into your possession.
 
@@ -119,7 +123,7 @@ I said in one of my letters, my dear Margaret, that I should find no friend on t
 
 I shall continue my journal concerning the stranger at intervals, should I have any fresh incidents to record.
 
-### August 13th, 17—.
+### August 13th
 
 My affection for my guest increases every day. He excites at once my admiration and my pity to an astonishing degree. How can I see so noble a creature destroyed by misery without feeling the most poignant grief? He is so gentle, yet so wise; his mind is so cultivated, and when he speaks, although his words are culled with the choicest art, yet they flow with rapidity and unparalleled eloquence.
 
@@ -137,7 +141,7 @@ Even broken in spirit as he is, no one can feel more deeply than he does the bea
 
 Will you smile at the enthusiasm I express concerning this divine wanderer? You would not if you saw him. You have been tutored and refined by books and retirement from the world, and you are therefore somewhat fastidious; but this only renders you the more fit to appreciate the extraordinary merits of this wonderful man. Sometimes I have endeavoured to discover what quality it is which he possesses that elevates him so immeasurably above any other person I ever knew. I believe it to be an intuitive discernment, a quick but never-failing power of judgment, a penetration into the causes of things, unequalled for clearness and precision; add to this a facility of expression and a voice whose varied intonations are soul-subduing music.
 
-### August 19th, 17—.
+### August 19th
 
 Yesterday the stranger said to me, “You may easily perceive, Captain Walton, that I have suffered great and unparalleled misfortunes. I had determined at one time that the memory of these evils should die with me, but you have won me to alter my determination. You seek for knowledge and wisdom, as I once did; and I ardently hope that the gratification of your wishes may not be a serpent to sting you, as mine has been. I do not know that the relation of my disasters will be useful to you; yet, when I reflect that you are pursuing the same course, exposing yourself to the same dangers which have rendered me what I am, I imagine that you may deduce an apt moral from my tale, one that may direct you if you succeed in your undertaking and console you in case of failure. Prepare to hear of occurrences which are usually deemed marvellous. Were we among the tamer scenes of nature I might fear to encounter your unbelief, perhaps your ridicule; but many things will appear possible in these wild and mysterious regions which would provoke the laughter of those unacquainted with the ever-varied powers of nature; nor can I doubt but that my tale conveys in its series internal evidence of the truth of the events of which it is composed.”
 
